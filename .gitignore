@@ -1,0 +1,33 @@
+# ==========================
+# DATASETS
+# ==========================
+**/Data/raw/
+**/Data/processed/
+
+# permitir README dentro de Data si existe
+!**/Data/README.md
+
+# ==========================
+# PYTHON
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modelos
+*.pkl
+*.joblib
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
